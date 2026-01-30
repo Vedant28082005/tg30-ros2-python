@@ -1,0 +1,22 @@
+# ROS build folders
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code / editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# ROS bags
+*.db3
+*.bag
+
+# Temporary files
+*.swp
